@@ -1,0 +1,32 @@
+{
+	"schemaVersion": 1,
+	"id": "backup",
+	"version": "${version}",
+	"name": "Backup",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"switchcodeur"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/backup/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			{
+				"value": "com.switchcodeur.backup.Backup",
+				"adapter": "kotlin"
+			}
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.5",
+		"minecraft": "~26.1",
+		"java": ">=25",
+		"fabric-api": "*",
+		"fabric-language-kotlin": "*"
+	}
+}
